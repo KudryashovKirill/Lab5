@@ -4,5 +4,6 @@ public class Main {
         System.out.println("добавлена строка для коммита 2 main");
         System.out.println("добавлена строка для коммита 3 main");
         System.out.println("добавлена строка для коммита 4 main");
+        System.out.println("изменение для слияния");
     }
 }
